@@ -1,0 +1,25 @@
+/*
+Theme Name: Jimmy Longley
+Theme URI: 
+Author: Jimmy Longley
+Author URI: 
+Description: A theme for my personal site
+Requires at least: 7.1
+Tested up to: 7.1
+Requires PHP: 5.7
+Version: 
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: jimmy-longley
+Tags: 
+*/
+
+.button1 {
+  border: 1px solid rgb(0, 120, 215);
+  padding: 5px 20px;
+}
+
+.button1:hover {
+  background-color: rgb(0, 120, 215);
+  color: #fff;
+}

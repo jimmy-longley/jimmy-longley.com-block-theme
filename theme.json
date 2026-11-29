@@ -1,0 +1,602 @@
+{
+  "$schema": "https://schemas.wp.org/wp/7.1/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "color": {
+      "palette": [
+        {
+          "color": "#E5A24C",
+          "name": "JFL Amber",
+          "slug": "amber"
+        },
+        {
+          "color": "#0078D7",
+          "name": "JFL Blue Accent",
+          "slug": "blueaccent"
+        },
+        {
+          "color": "#4DA6F0",
+          "name": "JFL Blue Large Text",
+          "slug": "bluelargetext"
+        },
+        {
+          "color": "#C3C9CE",
+          "name": "JFL Link Non White",
+          "slug": "linknonwhite"
+        },
+        {
+          "color": "#000000",
+          "name": "Background",
+          "slug": "background"
+        },
+        {
+          "color": "#ffffff",
+          "name": "Primary Text",
+          "slug": "primary-text"
+        },
+        {
+          "color": "#333333",
+          "name": "Main Border Color",
+          "slug": "main-border-color"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "1168px",
+      "wideSize": "1400px"
+    },
+    "spacing": {
+      "defaultSpacingSizes": false,
+      "spacingSizes": [
+        {
+          "name": "Small",
+          "slug": "small",
+          "size": "clamp(1rem, 2vw, 1.5rem)"
+        },
+        {
+          "name": "Medium",
+          "slug": "medium",
+          "size": "clamp(1.5rem, 4vw, 2.5rem)"
+        },
+        {
+          "name": "Large",
+          "slug": "large",
+          "size": "clamp(2.5rem, 6vw, 5rem)"
+        },
+        {
+          "name": "Content Padding",
+          "slug": "content-padding",
+          "size": "clamp(1.5rem, 5vw, 3.5rem)"
+        }
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "defaultFontSizes": false,
+      "fontFamilies": [
+        {
+          "fontFace": [
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "normal",
+              "fontWeight": "100",
+              "src": ["file:./assets/fonts/barlow/barlow-100-normal.woff2"]
+            },
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "normal",
+              "fontWeight": "200",
+              "src": ["file:./assets/fonts/barlow/barlow-200-normal.woff2"]
+            },
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "normal",
+              "fontWeight": "300",
+              "src": ["file:./assets/fonts/barlow/barlow-300-normal.woff2"]
+            },
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "normal",
+              "fontWeight": "400",
+              "src": ["file:./assets/fonts/barlow/barlow-400-normal.woff2"]
+            },
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "normal",
+              "fontWeight": "500",
+              "src": ["file:./assets/fonts/barlow/barlow-500-normal.woff2"]
+            },
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "normal",
+              "fontWeight": "600",
+              "src": ["file:./assets/fonts/barlow/barlow-600-normal.woff2"]
+            },
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "normal",
+              "fontWeight": "700",
+              "src": ["file:./assets/fonts/barlow/barlow-700-normal.woff2"]
+            },
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "normal",
+              "fontWeight": "800",
+              "src": ["file:./assets/fonts/barlow/barlow-800-normal.woff2"]
+            },
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "normal",
+              "fontWeight": "900",
+              "src": ["file:./assets/fonts/barlow/barlow-900-normal.woff2"]
+            },
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "italic",
+              "fontWeight": "100",
+              "src": ["file:./assets/fonts/barlow/barlow-100-italic.woff2"]
+            },
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "italic",
+              "fontWeight": "200",
+              "src": ["file:./assets/fonts/barlow/barlow-200-italic.woff2"]
+            },
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "italic",
+              "fontWeight": "300",
+              "src": ["file:./assets/fonts/barlow/barlow-300-italic.woff2"]
+            },
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "italic",
+              "fontWeight": "400",
+              "src": ["file:./assets/fonts/barlow/barlow-400-italic.woff2"]
+            },
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "italic",
+              "fontWeight": "500",
+              "src": ["file:./assets/fonts/barlow/barlow-500-italic.woff2"]
+            },
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "italic",
+              "fontWeight": "600",
+              "src": ["file:./assets/fonts/barlow/barlow-600-italic.woff2"]
+            },
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "italic",
+              "fontWeight": "700",
+              "src": ["file:./assets/fonts/barlow/barlow-700-italic.woff2"]
+            },
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "italic",
+              "fontWeight": "800",
+              "src": ["file:./assets/fonts/barlow/barlow-800-italic.woff2"]
+            },
+            {
+              "fontFamily": "Barlow",
+              "fontStyle": "italic",
+              "fontWeight": "900",
+              "src": ["file:./assets/fonts/barlow/barlow-900-italic.woff2"]
+            }
+          ],
+          "fontFamily": "Barlow, sans-serif",
+          "name": "Barlow",
+          "slug": "barlow"
+        },
+        {
+          "fontFace": [
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "normal",
+              "fontWeight": "100",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-100-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "normal",
+              "fontWeight": "200",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-200-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "normal",
+              "fontWeight": "300",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-300-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "normal",
+              "fontWeight": "400",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-400-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "normal",
+              "fontWeight": "500",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-500-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "normal",
+              "fontWeight": "600",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-600-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "normal",
+              "fontWeight": "700",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-700-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "normal",
+              "fontWeight": "800",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-800-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "normal",
+              "fontWeight": "900",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-900-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "italic",
+              "fontWeight": "100",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-100-italic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "italic",
+              "fontWeight": "200",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-200-italic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "italic",
+              "fontWeight": "300",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-300-italic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "italic",
+              "fontWeight": "400",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-400-italic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "italic",
+              "fontWeight": "500",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-500-italic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "italic",
+              "fontWeight": "600",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-600-italic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "italic",
+              "fontWeight": "700",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-700-italic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "italic",
+              "fontWeight": "800",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-800-italic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"Barlow Condensed\"",
+              "fontStyle": "italic",
+              "fontWeight": "900",
+              "src": [
+                "file:./assets/fonts/barlow-condensed/barlow-condensed-900-italic.woff2"
+              ]
+            }
+          ],
+          "fontFamily": "\"Barlow Condensed\", sans-serif",
+          "name": "Barlow Condensed",
+          "slug": "barlow-condensed"
+        },
+        {
+          "fontFace": [
+            {
+              "fontFamily": "\"IBM Plex Mono\"",
+              "fontStyle": "normal",
+              "fontWeight": "100",
+              "src": [
+                "file:./assets/fonts/ibm-plex-mono/ibm-plex-mono-100-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"IBM Plex Mono\"",
+              "fontStyle": "normal",
+              "fontWeight": "200",
+              "src": [
+                "file:./assets/fonts/ibm-plex-mono/ibm-plex-mono-200-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"IBM Plex Mono\"",
+              "fontStyle": "normal",
+              "fontWeight": "300",
+              "src": [
+                "file:./assets/fonts/ibm-plex-mono/ibm-plex-mono-300-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"IBM Plex Mono\"",
+              "fontStyle": "normal",
+              "fontWeight": "400",
+              "src": [
+                "file:./assets/fonts/ibm-plex-mono/ibm-plex-mono-400-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"IBM Plex Mono\"",
+              "fontStyle": "normal",
+              "fontWeight": "500",
+              "src": [
+                "file:./assets/fonts/ibm-plex-mono/ibm-plex-mono-500-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"IBM Plex Mono\"",
+              "fontStyle": "normal",
+              "fontWeight": "600",
+              "src": [
+                "file:./assets/fonts/ibm-plex-mono/ibm-plex-mono-600-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"IBM Plex Mono\"",
+              "fontStyle": "normal",
+              "fontWeight": "700",
+              "src": [
+                "file:./assets/fonts/ibm-plex-mono/ibm-plex-mono-700-normal.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"IBM Plex Mono\"",
+              "fontStyle": "italic",
+              "fontWeight": "100",
+              "src": [
+                "file:./assets/fonts/ibm-plex-mono/ibm-plex-mono-100-italic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"IBM Plex Mono\"",
+              "fontStyle": "italic",
+              "fontWeight": "200",
+              "src": [
+                "file:./assets/fonts/ibm-plex-mono/ibm-plex-mono-200-italic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"IBM Plex Mono\"",
+              "fontStyle": "italic",
+              "fontWeight": "300",
+              "src": [
+                "file:./assets/fonts/ibm-plex-mono/ibm-plex-mono-300-italic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"IBM Plex Mono\"",
+              "fontStyle": "italic",
+              "fontWeight": "400",
+              "src": [
+                "file:./assets/fonts/ibm-plex-mono/ibm-plex-mono-400-italic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"IBM Plex Mono\"",
+              "fontStyle": "italic",
+              "fontWeight": "500",
+              "src": [
+                "file:./assets/fonts/ibm-plex-mono/ibm-plex-mono-500-italic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"IBM Plex Mono\"",
+              "fontStyle": "italic",
+              "fontWeight": "600",
+              "src": [
+                "file:./assets/fonts/ibm-plex-mono/ibm-plex-mono-600-italic.woff2"
+              ]
+            },
+            {
+              "fontFamily": "\"IBM Plex Mono\"",
+              "fontStyle": "italic",
+              "fontWeight": "700",
+              "src": [
+                "file:./assets/fonts/ibm-plex-mono/ibm-plex-mono-700-italic.woff2"
+              ]
+            }
+          ],
+          "fontFamily": "\"IBM Plex Mono\", monospace",
+          "name": "IBM Plex Mono",
+          "slug": "ibm-plex-mono"
+        }
+      ],
+      "fontSizes": [
+        {
+          "fluid": {
+            "max": "0.75rem",
+            "min": "0.625rem"
+          },
+          "name": "XX-Small",
+          "size": "0.75rem",
+          "slug": "xx-small"
+        },
+        {
+          "fluid": {
+            "max": "1rem",
+            "min": "0.875rem"
+          },
+          "name": "X-Small",
+          "size": "1rem",
+          "slug": "x-small"
+        },
+        {
+          "fluid": {
+            "max": "1.125rem",
+            "min": "0.95rem"
+          },
+          "name": "Small",
+          "size": "1.125rem",
+          "slug": "small"
+        },
+        {
+          "fluid": {
+            "max": "1.3125rem",
+            "min": "1.125rem"
+          },
+          "name": "Medium",
+          "size": "1.3125rem",
+          "slug": "medium"
+        },
+        {
+          "fluid": {
+            "max": "1.4375rem",
+            "min": "1.25rem"
+          },
+          "name": "Intermediate",
+          "size": "1.4375rem",
+          "slug": "intermediate"
+        },
+        {
+          "fluid": {
+            "max": "1.875rem",
+            "min": "1.250em"
+          },
+          "name": "Large",
+          "size": "1.875rem",
+          "slug": "large"
+        },
+        {
+          "fluid": {
+            "max": "2.625rem",
+            "min": "1.625rem"
+          },
+          "name": "X-Large",
+          "size": "2.625rem",
+          "slug": "x-large"
+        },
+        {
+          "fluid": {
+            "max": "4rem",
+            "min": "1.75rem"
+          },
+          "name": "XX-Large",
+          "size": "4rem",
+          "slug": "xx-large"
+        },
+        {
+          "fluid": {
+            "max": "6rem",
+            "min": "2rem"
+          },
+          "name": "3X-Large",
+          "size": "4.5rem",
+          "slug": "3xl"
+        },
+        {
+          "fluid": {
+            "max": "7.75rem",
+            "min": "2.25rem"
+          },
+          "name": "4X-Large",
+          "size": "5.5rem",
+          "slug": "4xl"
+        }
+      ]
+    },
+    "useRootPaddingAwareAlignments": true
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--background)",
+      "text": "var(--wp--preset--color--primary-text)"
+    },
+    "css": ".button1 {\n border: 1px solid rgb(0, 120, 215);\n color: rgb(0, 120, 215);\n padding: 10px 20px;\n}\n.button1:hover {\n  background-color: rgb(0, 120, 215);\n  color: #ffffff;\n}\n.button2 {\n background-color: rgb(0, 120, 215);\n padding: 20px 25px; font-weight: bold;\n} .button2:hover { color: #000000; background: rgb(77, 166, 240) !important; }\n.button3 { padding: 20px 25px; border: 1px solid #C3C9CE; font-weight: bold; } .button3:hover { color: rgb(0, 120, 215); border: 1px solid rgb(0, 120, 215); }\n/* Header Vertical Alignment Fix */\n.wp-block-site-title {\n  line-height: 1 !important;\n  margin-bottom: 0 !important;\n  padding-bottom: 0 !important;\n}\n.wp-block-site-tagline {\n  margin-bottom: 0 !important;\n  padding-bottom: 0 !important;\n}\n.wp-block-group.is-layout-row {\n  display: flex !important;\n  align-items: flex-end !important;\n}\n .current-menu-item {\n border-bottom: 2px solid rgb(0, 120, 215); \n}\n header {\n border-bottom: 1px solid rgba(255, 255, 255, 0.2); \n}\n .margin-bottom-zero {\n margin-bottom: 0 !important;\n line-height: 1em;\n }\nfooter nav ul li a { text-decoration: underline !important; }\n\nfooter nav ul li a:hover { text-decoration: none !important; }\nheader nav li.current-menu-item.button1 { border-bottom: 0; background-color: rgb(0, 120, 215); color: #000; }div.wpforms-container-full .wpforms-form button[type=submit] {background-color: rgb(0, 120, 215)!important; font-family: 'Barlow', sans-serif !important; font-size: 20px !important; font-weight: 700 !important;}\n@media (min-width: 782px) {\n .stack-media {\n align-items: flex-end !important;\n }\n}\n",
+    "elements": {
+      "h1": {
+        "typography": {
+          "fontSize": "var(--wp--preset--font-size--x-large)"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--secondary)"
+        },
+        "typography": {
+          "textDecoration": "underline"
+        }
+      }
+    },
+    "spacing": {
+      "padding": {
+        "left": "var(--wp--preset--spacing--content-padding)",
+        "right": "var(--wp--preset--spacing--content-padding)"
+      }
+    },
+    "typography": {
+      "fontFamily": "system-ui, sans-serif",
+      "fontSize": "var(--wp--preset--typography--font-size--normal)",
+      "lineHeight": "1.6"
+    }
+  },
+  "templateParts": [
+    {
+      "area": "header",
+      "name": "header"
+    },
+    {
+      "area": "footer",
+      "name": "footer"
+    }
+  ]
+}
